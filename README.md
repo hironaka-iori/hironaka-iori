@@ -1,16 +1,19 @@
-## Hi there 👋
+# 広中依緒璃
 
-<!--
-**hironaka-iori/hironaka-iori** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Currently a senior high school student. Male to Female.
 
-Here are some ideas to get you started:
+## Affiliations
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+- Member of [Computerization](https://github.com/Computerization), [Computerization '25 Core](https://github.com/orgs/Computerization/teams/computerization-25);
+- Member and co-founder of [WFLA AI Lab](https://github.com/WFLA-AI-Lab).
+
+## Contact
+
+- **X (Twitter)**: [@hironakaiori](https://x.com/hironakaiori)
+- **Bilibili**: [広中依緒璃](https://space.bilibili.com/1071326933)
+
+
+## What I'm working on
+
+- I am researching on a maximum solution of the snake-in-the-box question under the dimension 9, and possibly further working on larger dimensions or even a general formula. See repo below: [optimisation of the snake-in-the-box under the dimension 9](https://github.com/hironaka-iori/Snake-in-the-box-in-9)
+- I am planning on researching further onto amicable numbers.
