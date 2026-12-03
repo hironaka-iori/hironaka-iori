@@ -11,6 +11,7 @@ Currently a senior high school student. Male to Female.
 
 - **X (Twitter)**: [@hironakaiori](https://x.com/hironakaiori)
 - **Bilibili**: [広中依緒璃](https://space.bilibili.com/1071326933)
+- **Instagram**: [広中依緒璃](https://www.instagram.com/hironaka509iori/)
 
 
 ## What I'm working on
