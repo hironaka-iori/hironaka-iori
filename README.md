@@ -17,3 +17,6 @@ Currently a senior high school student. Male to Female.
 
 - I am researching on a maximum solution of the snake-in-the-box question under the dimension 9, and possibly further working on larger dimensions or even a general formula. See repo below: [optimisation of the snake-in-the-box under the dimension 9](https://github.com/hironaka-iori/Snake-in-the-box-in-9)
 - I am planning on researching further onto amicable numbers.
+
+
+[![@hironaka-iori's GitHub Wrapped 2026](https://git-wrapped.com/api/github/wrapped-card?username=hironaka-iori&theme=4)](https://git-wrapped.com/2026/hironaka-iori)
